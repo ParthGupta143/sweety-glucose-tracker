@@ -104,7 +104,52 @@ Reading request example: `{"date":"2026-10-15","slot":"After lunch","value":145}
 - Passwords must be at least eight characters and at most 72 UTF-8 bytes, consistent with bcrypt's input limit.
 - JWTs expire in one day and are stored in sessionStorage for this local demonstration. For production I would prefer an HttpOnly secure cookie with CSRF protection, add rate limiting, HTTPS, account recovery, stronger security review and privacy controls.
 - With more time I would add frontend tests, pagination and continuous integration. No real patient data should be used in this demo.
+```
 
-## Screenshots
+## Application Screenshots
 
-After starting the app, capture your own screenshots of registration/login, readings, validation and reports. Add them to `screenshots/` and link them here. Only use demo data. This source package does not contain fabricated runtime screenshots.
+### 1. Login Page
+![Login Page](screenshots/01.login.png)
+
+### 2. Registration Page
+![Registration Page](screenshots/02.register.png)
+
+### 3. Dashboard
+![Dashboard](screenshots/03.dashboard.png)
+
+### 4. Add Glucose Reading
+![Add Reading](screenshots/04.add-reading.png)
+
+### 5. Edit Glucose Reading
+![Edit Reading](screenshots/05.edit-reading.png)
+
+### 6. Delete Glucose Reading
+![Delete Reading](screenshots/06.delete-reading.png)
+
+### 7. Input Validation
+
+The application displays appropriate error messages when invalid
+or duplicate glucose readings are submitted.
+
+![Validation Error 1](screenshots/07.validation-error_1.png)
+
+![Validation Error 2](screenshots/08.validation-error_2.png)
+
+### 8. Daily and Monthly Reports
+![Reports](screenshots/09.reports.png)
+
+### 9. Glucose Trend Chart
+![Glucose Chart](screenshots/10.glucose-chart.png)
+
+### 10. Automated Test Results
+
+All 23 automated tests passed successfully across 2 test suites
+using Jest and Supertest.
+
+- Test Suites: 2/2 passed
+- Tests: 23/23 passed
+- Failed Tests: 0
+- Execution Time: 3.806 seconds
+
+![Automated Test Results](screenshots/11.test-cases-passed.png)
+

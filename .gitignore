@@ -24,3 +24,5 @@ Thumbs.db
 # Editor configuration
 .vscode/
 .idea/
+
+desktop.ini
