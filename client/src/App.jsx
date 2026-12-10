@@ -1,0 +1,4 @@
+import {BrowserRouter,Routes,Route,Navigate,Outlet} from 'react-router-dom';import {AuthProvider} from './context/AuthContext';import ProtectedRoute from './components/ProtectedRoute';import Navbar from './components/Navbar';import Login from './pages/Login';import Register from './pages/Register';import Dashboard from './pages/Dashboard';import Reports from './pages/Reports';
+function Layout(){return <><Navbar/><Outlet/><footer>Personal tracking only · Not medical advice</footer></>;}
+export default function App(){return <BrowserRouter><AuthProvider><Routes><Route path="/login" element={<Login/>}/><Route path="/register" element={<Register/>}/><Route element={<ProtectedRoute/>}><Route element={<Layout/>}><Route index element={<Dashboard/>}/><Route path="/reports" element={<Reports/>}/></Route></Route><Route path="*" element={<Navigate to="/" replace/>}/></Routes></AuthProvider></BrowserRouter>;}
+

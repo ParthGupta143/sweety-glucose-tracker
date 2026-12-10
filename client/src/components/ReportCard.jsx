@@ -1,0 +1,3 @@
+import {formatDate} from '../utils/date';
+export default function ReportCard({title,report}){return <section className="panel"><h2>{title}</h2><p className="muted">{formatDate(report.start)}{report.start!==report.end?` – ${formatDate(report.end)}`:''}</p>{report.count===0?<p className="empty">No readings in this period. Your report will appear once you record readings.</p>:<div className="metrics">{[['Highest',report.highest.toFixed(1)],['Lowest',report.lowest.toFixed(1)],['Average',report.average.toFixed(1)],['Readings',report.count]].map(([label,value])=><div key={label}><small>{label}</small><strong>{value}</strong><small>{label==='Readings'?'entries':'mg/dl'}</small></div>)}</div>}</section>;}
+
